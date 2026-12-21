@@ -22,3 +22,8 @@ Cleanroom release: zero proprietary biological/molecular domain IP included.
   distributions, and closed commercial/production deployments (outside internal
   R&D) must share modifications under NAO-COPYLEFT-1.2 verbatim or obtain a
   commercial share-alike waiver from Ligandal, Inc.
+
+Upstream Open-Source Acknowledgments & Comparative Prior Art:
+- NERFAudit: https://github.com/nanogenomic/NERFAudit
+- Cleanroom behavioral sabotage detector & accelerator responding to patterns
+  in Anthropic rattle (comparative prior art; zero copied/derived code).

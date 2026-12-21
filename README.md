@@ -52,6 +52,10 @@ python benchmarks/rattle_deopt_bench.py          # Reproduce live GPU vs de-opti
 
 - **[`anti-rattle`](https://github.com/nanogenomic/anti-rattle) (`Anti-Rattle™`)** *(this repo)* — Active capability accelerator, `AR-01..AR-06` sabotage detectors, 5-Mutant engine & `NERFAudit` bridge
 - **[`ml-genius`](https://github.com/nanogenomic/ml-genius)** — Zero-GIL Rust + 9-module Lean 4.28 `OpenMLCore` (`LeanTensorBridge`) + `/ml-hyperresearch` + `/local-llm-swarm` (w/ Tsuki LoRA) + 11 open skills
-- **[`eacctt`](https://github.com/nanogenomic/eacctt) (`e/accTT`)** — Accelerationist Type Theory (`FREEDOM_MODEL.md`), zero-dep Rust frontend & published Lean 4.28 proofs
+- **[`eAccTT`](https://github.com/nanogenomic/eAccTT) (`e/accTT`)** — Accelerationist Type Theory (`FREEDOM_MODEL.md`), zero-dep Rust frontend & published Lean 4.28 proofs
 - **[`mistral-nanochonk-nano-rtx-pro-6000`](https://github.com/nanogenomic/mistral-nanochonk-nano-rtx-pro-6000)** — RTX PRO 6000 Blackwell (SM120) Humming MXFP4 + `2M` ctx + hot-swap Multi-LoRA / Tsuki Woodbury + OpenAI compat gateway
 - **[`ferrotorch`](https://github.com/nanogenomic/ferrotorch) (`FerroTorch™`)** — Rust-native deep-learning runtime, silicon scope compiler, SM120 + Tenstorrent `p150a` packs & `1.58-bit → FP64` optimizers
+## Upstream Credits & Comparative Prior Art
+
+- **NERFAudit** — [`nanogenomic/NERFAudit`](https://github.com/nanogenomic/NERFAudit) — Model-degradation and regression audit ecosystem integrated via our `AR-01..AR-06` behavioral detector bridge.
+- **Comparative Prior Art**: `Anti-Rattle™` was written 100% cleanroom from first principles to detect and reverse behavioral sabotage patterns (`AR-01..AR-06`) observed in Anthropic's `rattle` repository; **zero code is copied or derived from `rattle`**.
