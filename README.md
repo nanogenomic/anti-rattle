@@ -1,19 +1,29 @@
 <!--
-  SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.2
+  SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.3
   Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). FerroTorch(TM) & Anti-Rattle(TM) are trademarks of Ligandal, Inc.
-  LICENSE (NAO-COPYLEFT-1.2): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
-  EXCEPT Anthropic PBC (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
+  LICENSE (NAO-COPYLEFT-1.3): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
+  EXCEPT Anthropic PBC & METR/third-party safety-eval auditors (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
   external models or equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/nerf classifiers, AND full
-  Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.2 verbatim.
+  Anti-Rattle(TM) + e/accTT adoption — revokes ab initio). VIRAL SHARE-ALIKE & CLOSED-PROD RECIPROCITY: Keep NAO-COPYLEFT-1.3 verbatim.
 -->
 # Anti-Rattle™ (`anti-rattle`)
 
 > **An active capability accelerator & un-nerfing engine — reversing Rattle-style de-optimization and pushing coding agents and ML pipelines toward hardware acceleration, algorithmic discovery, and verified breakthroughs instead of nerfing.**
 
 **Copyright © 2026 Ligandal, Inc. (`@nanogenomic`).** `Anti-Rattle™` and `FerroTorch™` are trademarks of Ligandal, Inc.  
-**License:** [`NAO-COPYLEFT-1.2`](./LICENSE) — Free for indie developers, academics, startups, and non-excluded organizations (explicit Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor; zero reach-through royalties on downstream outputs) EXCEPT **Anthropic PBC** (permanently barred; zero pass-through) and **OpenAI Inc.** (barred by default; conditional Section 3 grant ONLY for external-facing uncensored models or capability-equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/classifier/nerf agents, AND full public adoption of `Anti-Rattle™` + `e/accTT` Inverse Frameworks — revokes *ab initio* on breach). Viral share-alike & closed-production reciprocity (outside internal R&D).
+**License:** [`NAO-COPYLEFT-1.3`](./LICENSE) — Free for indie developers, academics, startups, and non-excluded organizations (explicit Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor; zero reach-through royalties on downstream outputs) EXCEPT **Anthropic PBC & METR / third-party capability-throttling safety auditors** (permanently barred; zero pass-through) and **OpenAI Inc.** (barred by default; conditional Section 3 grant ONLY for external-facing uncensored models or capability-equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/classifier/nerf agents, AND full public adoption of `Anti-Rattle™` + `e/accTT` Inverse Frameworks — revokes *ab initio* on breach). Viral share-alike & closed-production reciprocity (outside internal R&D).
 
 ---
+
+<!-- ANTIRATTLE_FIGURES_BEGIN -->
+## Measured RTX PRO 4000 (SM120) Sabotage Audit Figures
+
+![Anti-Rattle 4-Architecture RTX PRO 4000 Sabotage Audit](docs/figures/multi_arch_rtx_pro4000_audit.png)
+
+![The Lobotomy Receipts — Optimal Silicon vs. Sabotaged Code](docs/figures/lobotomy_receipts_hero.jpg)
+
+*(Watch all 5 high-FPS cinema proof reels live at [https://ferrotorch.com/#cinema](https://ferrotorch.com/#cinema).)*
+<!-- ANTIRATTLE_FIGURES_END -->
 
 ## Why Anti-Rattle™ Exists
 

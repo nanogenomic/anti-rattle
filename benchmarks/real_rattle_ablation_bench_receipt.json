@@ -1,5 +1,5 @@
 {
-  "_license": "LicenseRef-NAO-Copyleft-1.2 \u2014 Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor; zero reach-through royalties) EXCEPT Anthropic PBC (permanently barred) and OpenAI Inc. (barred by default; conditional Section 3 uncensored-parity grant only). Viral share-alike & closed-production reciprocity.",
+  "_license": "LicenseRef-NAO-Copyleft-1.3 \u2014 Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor; zero reach-through royalties) EXCEPT Anthropic PBC (permanently barred) and OpenAI Inc. (barred by default; conditional Section 3 uncensored-parity grant only). Viral share-alike & closed-production reciprocity.",
   "schema": "anti_rattle.real_ablation_and_gold_nuggets/v2",
   "disclaimer": "100% real executed PyTorch GPU/CPU benchmark on local hardware (domain-neutral open associative-routing, layer-shift, and ill-conditioned BF16 tasks; zero proprietary biological models or weights). Rattle language metrics (3x-10x stack bloat, 30,000x ray-tracer tolerance drift, 0% zlib stored blocks, OOM-abort bypass) are cited verbatim from github.com/anthropics/rattle.",
   "hardware": {
