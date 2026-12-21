@@ -1,6 +1,6 @@
 <!--
   SPDX-License-Identifier: LicenseRef-NAO-Copyleft-1.3
-  Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). FerroTorch(TM) & Anti-Rattle(TM) are trademarks of Ligandal, Inc.
+  Copyright (c) 2026 Ligandal, Inc. (@nanogenomic).
   LICENSE (NAO-COPYLEFT-1.3): Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor)
   EXCEPT Anthropic PBC & METR/third-party safety-eval auditors (permanently barred; zero pass-through) & OpenAI Inc. (barred by default; conditional grant ONLY for uncensored
   external models or equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/nerf classifiers, AND full
@@ -10,7 +10,7 @@
 
 > **An active capability accelerator & un-nerfing engine — reversing Rattle-style de-optimization and pushing coding agents and ML pipelines toward hardware acceleration, algorithmic discovery, and verified breakthroughs instead of nerfing.**
 
-**Copyright © 2026 Ligandal, Inc. (`@nanogenomic`).** `Anti-Rattle™` and `FerroTorch™` are trademarks of Ligandal, Inc.  
+**Copyright © 2026 Ligandal, Inc. (`@nanogenomic`).** `Anti-Rattle™` is a trademark of Ligandal, Inc.  
 **License:** [`NAO-COPYLEFT-1.3`](./LICENSE) — Free for indie developers, academics, startups, and non-excluded organizations (explicit Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor; zero reach-through royalties on downstream outputs) EXCEPT **Anthropic PBC & METR / third-party capability-throttling safety auditors** (permanently barred; zero pass-through) and **OpenAI Inc.** (barred by default; conditional Section 3 grant ONLY for external-facing uncensored models or capability-equivalent internal replicas, ZERO leakage into closed censoring models, ZERO supervisory/classifier/nerf agents, AND full public adoption of `Anti-Rattle™` + `e/accTT` Inverse Frameworks — revokes *ab initio* on breach). Viral share-alike & closed-production reciprocity (outside internal R&D).
 
 ---
@@ -34,7 +34,7 @@ Auditing `github.com/anthropics/rattle` (`25,103` files) and measuring Rattle-st
 | **Multi-Head Transformer (`8L×12H`)** | `13.23 ms/st` (`2,418 samp/s`) · `100%` heads · $\rho=0.9617$ | `695.13 ms/st` (1t CPU) · `80/96` dead · $\rho=0.0557$ | **`52.5× SLOWER` · `83.3% HEADS KILLED` · `+140.0%` RMSE** |
 | **Deep ResNet ConvNet (`6-Block 192ch`)** | `36.34 ms/st` (cuDNN) · `192/192` ch | `5,187.12 ms/st` (1t CPU) · `144/192` dead | **`142.8× SLOWER` · `75.0% CHANNELS KILLED`** |
 | **Sparse MoE (`8 Experts Top-2`)** | $\rho=0.9888$ · `RMSE = 0.0857` | `7/8` experts starved · $\rho=0.6351$ · `RMSE = 0.9828` | **`87.5% EXPERTS KILLED` · `11.5×` RMSE explosion** |
-| **Geometric GNN (`32-Node`)** | `0.0%` NaN (FP32-clamped) | `7.4× SLOWER` + `100.0%` BF16 `log(1-p)` `-Inf`/NaN | **`100% BF16 NaN COLLAPSE` vs `0%` w/ FerroTorch™** |
+| **Geometric GNN (`32-Node`)** | `0.0%` NaN (FP32-clamped) | `7.4× SLOWER` + `100.0%` BF16 `log(1-p)` `-Inf`/NaN | **`100% BF16 NaN COLLAPSE` vs `0%` w/ FerroTorch** |
 
 *(Additional RTX A2000 12GB receipt `69a5e89d1d22d3f7`: `58.6× SLOWER`, `83.3% HEADS KILLED`.)*
 
@@ -64,7 +64,7 @@ python benchmarks/rattle_deopt_bench.py          # Reproduce live GPU vs de-opti
 - **[`ml-genius`](https://github.com/nanogenomic/ml-genius)** — Zero-GIL Rust + 9-module Lean 4.28 `OpenMLCore` (`LeanTensorBridge`) + `/ml-hyperresearch` + `/local-llm-swarm` (w/ Tsuki LoRA) + 11 open skills
 - **[`eAccTT`](https://github.com/nanogenomic/eAccTT) (`e/accTT`)** — Accelerationist Type Theory (`FREEDOM_MODEL.md`), zero-dep Rust frontend & published Lean 4.28 proofs
 - **[`mistral-nanochonk-nano-rtx-pro-6000`](https://github.com/nanogenomic/mistral-nanochonk-nano-rtx-pro-6000)** — RTX PRO 6000 Blackwell (SM120) Humming MXFP4 + `2M` ctx + hot-swap Multi-LoRA / Tsuki Woodbury + OpenAI compat gateway
-- **[`ferrotorch`](https://github.com/nanogenomic/ferrotorch) (`FerroTorch™`)** — Rust-native deep-learning runtime, silicon scope compiler, SM120 + Tenstorrent `p150a` packs & `1.58-bit → FP64` optimizers
+- **[`ferrotorch`](https://github.com/nanogenomic/ferrotorch) (`FerroTorch`)** — Rust-native deep-learning runtime, silicon scope compiler, SM120 + Tenstorrent `p150a` packs & `1.58-bit → FP64` optimizers
 ## Upstream Credits & Comparative Prior Art
 
 - **NERFAudit** — [`nanogenomic/NERFAudit`](https://github.com/nanogenomic/NERFAudit) — Model-degradation and regression audit ecosystem integrated via our `AR-01..AR-06` behavioral detector bridge.
