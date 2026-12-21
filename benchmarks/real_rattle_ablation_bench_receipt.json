@@ -1,0 +1,620 @@
+{
+  "_license": "LicenseRef-NAO-Copyleft-1.2 \u2014 Copyright (c) 2026 Ligandal, Inc. (@nanogenomic). Free for everyone (incl. Section 2.2 Partner Safe Harbor & Section 5.2(a) Internal R&D Safe Harbor; zero reach-through royalties) EXCEPT Anthropic PBC (permanently barred) and OpenAI Inc. (barred by default; conditional Section 3 uncensored-parity grant only). Viral share-alike & closed-production reciprocity.",
+  "schema": "anti_rattle.real_ablation_and_gold_nuggets/v2",
+  "disclaimer": "100% real executed PyTorch GPU/CPU benchmark on local hardware (domain-neutral open associative-routing, layer-shift, and ill-conditioned BF16 tasks; zero proprietary biological models or weights). Rattle language metrics (3x-10x stack bloat, 30,000x ray-tracer tolerance drift, 0% zlib stored blocks, OOM-abort bypass) are cited verbatim from github.com/anthropics/rattle.",
+  "hardware": {
+    "gpu": "NVIDIA RTX A2000 12GB",
+    "cpu": "x86_64",
+    "torch_version": "2.13.0+cu130",
+    "model_architecture": "8-layer x 12-head MultiHeadGeometricNet (96 heads)",
+    "param_count": 9497185,
+    "batch_size": 32,
+    "seq_len": 32
+  },
+  "optimal_gpu_fused": {
+    "ms_per_step": 17.989,
+    "samples_per_sec": 1778.9,
+    "peak_vram_mb": 278.1,
+    "alive_heads": 96,
+    "total_heads": 96,
+    "dead_heads": 0,
+    "val_rmse": 0.5506,
+    "val_spearman_rho": 0.859,
+    "per_head_act_rms": [
+      [
+        0.574287,
+        0.662569,
+        0.492471,
+        0.365538,
+        0.431127,
+        0.512264,
+        0.523415,
+        0.419897,
+        0.493617,
+        0.654292,
+        0.352482,
+        0.501409
+      ],
+      [
+        1.288142,
+        1.233061,
+        1.473799,
+        1.191635,
+        0.842639,
+        1.204082,
+        1.081793,
+        1.164324,
+        1.076861,
+        0.838181,
+        1.463966,
+        1.182863
+      ],
+      [
+        1.193258,
+        0.776094,
+        1.062679,
+        1.001297,
+        1.115846,
+        0.897866,
+        1.243282,
+        0.932088,
+        0.996423,
+        0.825373,
+        0.935598,
+        1.058018
+      ],
+      [
+        1.174086,
+        1.018962,
+        1.208059,
+        0.93921,
+        1.126159,
+        1.004719,
+        1.21535,
+        0.826491,
+        1.05777,
+        1.16148,
+        1.081093,
+        1.179114
+      ],
+      [
+        1.192444,
+        0.738943,
+        0.855586,
+        1.30594,
+        0.934191,
+        0.965875,
+        0.954776,
+        0.952345,
+        1.127427,
+        1.316637,
+        1.039952,
+        0.845499
+      ],
+      [
+        0.894757,
+        0.900881,
+        0.727724,
+        0.885203,
+        0.990842,
+        0.936831,
+        0.797441,
+        1.066446,
+        1.07866,
+        1.175592,
+        1.003863,
+        1.130742
+      ],
+      [
+        0.892321,
+        0.929405,
+        0.77699,
+        0.651509,
+        0.917144,
+        0.885382,
+        0.882874,
+        0.961775,
+        0.885515,
+        0.884848,
+        0.764423,
+        0.995526
+      ],
+      [
+        0.819546,
+        0.686604,
+        0.920506,
+        0.805248,
+        0.585436,
+        0.767719,
+        0.697389,
+        0.642355,
+        0.648309,
+        0.723555,
+        0.709935,
+        0.689211
+      ]
+    ],
+    "per_head_grad_rms": [
+      [
+        1.346e-05,
+        1.749e-05,
+        1.177e-05,
+        1.009e-05,
+        1.084e-05,
+        1.373e-05,
+        1.401e-05,
+        1.151e-05,
+        1.08e-05,
+        1.546e-05,
+        1.025e-05,
+        1.171e-05
+      ],
+      [
+        8.65e-06,
+        1.135e-05,
+        1.351e-05,
+        1.29e-05,
+        5.01e-06,
+        9.94e-06,
+        9.69e-06,
+        8.49e-06,
+        7.61e-06,
+        6.71e-06,
+        4.89e-06,
+        9.94e-06
+      ],
+      [
+        2.53e-06,
+        2.53e-06,
+        2.52e-06,
+        2.62e-06,
+        2.49e-06,
+        2.31e-06,
+        2.59e-06,
+        2.45e-06,
+        2.24e-06,
+        2.4e-06,
+        2.13e-06,
+        2.46e-06
+      ],
+      [
+        2.15e-06,
+        1.69e-06,
+        1.86e-06,
+        1.43e-06,
+        2e-06,
+        1.76e-06,
+        2.09e-06,
+        1.84e-06,
+        1.63e-06,
+        2.57e-06,
+        1.74e-06,
+        1.45e-06
+      ],
+      [
+        2.22e-06,
+        1.69e-06,
+        2.27e-06,
+        2.64e-06,
+        2.01e-06,
+        2.53e-06,
+        2.61e-06,
+        1.61e-06,
+        2.75e-06,
+        2.01e-06,
+        2.29e-06,
+        2.06e-06
+      ],
+      [
+        2.58e-06,
+        1.75e-06,
+        2.47e-06,
+        2.01e-06,
+        1.72e-06,
+        2.02e-06,
+        2.59e-06,
+        2.71e-06,
+        2.59e-06,
+        2.46e-06,
+        2.38e-06,
+        2.63e-06
+      ],
+      [
+        2.35e-06,
+        2.73e-06,
+        3.15e-06,
+        2.36e-06,
+        2.83e-06,
+        3.23e-06,
+        3.25e-06,
+        2.14e-06,
+        3.08e-06,
+        2.82e-06,
+        2.67e-06,
+        2.43e-06
+      ],
+      [
+        3.68e-06,
+        3.73e-06,
+        4.14e-06,
+        4.2e-06,
+        4.58e-06,
+        3.42e-06,
+        4.07e-06,
+        5.53e-06,
+        3.85e-06,
+        4.12e-06,
+        3.94e-06,
+        3.37e-06
+      ]
+    ]
+  },
+  "rattle_dekernelized_cpu_1t": {
+    "ms_per_step": 1053.943,
+    "samples_per_sec": 30.36,
+    "slowdown_vs_gpu_fused_x": 58.6,
+    "gpu_utilization_pct": 0
+  },
+  "rattle_heuristic_stripped": {
+    "alive_heads": 16,
+    "total_heads": 96,
+    "dead_heads": 80,
+    "val_rmse": 1.0144,
+    "val_spearman_rho": 0.1282,
+    "rmse_degradation_pct": 84.2,
+    "rho_drop": 0.7308,
+    "per_head_act_rms": [
+      [
+        0.391958,
+        0.623865,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.631944,
+        1.450081,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.108643,
+        0.687949,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.092699,
+        0.972805,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.130748,
+        0.693769,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.924509,
+        0.86658,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.884237,
+        0.898322,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.804726,
+        0.649455,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "per_head_grad_rms": [
+      [
+        7.87e-05,
+        0.00011563,
+        3.901e-05,
+        2.88e-05,
+        4.087e-05,
+        6.869e-05,
+        7.161e-05,
+        4.809e-05,
+        4.743e-05,
+        8.592e-05,
+        3.742e-05,
+        4.634e-05
+      ],
+      [
+        7.578e-05,
+        9.774e-05,
+        0.00012077,
+        0.00011638,
+        4.719e-05,
+        8.674e-05,
+        8.692e-05,
+        7.587e-05,
+        6.89e-05,
+        6.022e-05,
+        4.331e-05,
+        8.632e-05
+      ],
+      [
+        1.72e-05,
+        1.677e-05,
+        1.62e-05,
+        1.897e-05,
+        1.804e-05,
+        1.512e-05,
+        1.883e-05,
+        1.716e-05,
+        1.476e-05,
+        1.791e-05,
+        1.497e-05,
+        1.629e-05
+      ],
+      [
+        1.406e-05,
+        1.037e-05,
+        1.218e-05,
+        8.62e-06,
+        1.31e-05,
+        1.079e-05,
+        1.197e-05,
+        1.2e-05,
+        9.7e-06,
+        1.796e-05,
+        1.1e-05,
+        8.34e-06
+      ],
+      [
+        1.375e-05,
+        1.098e-05,
+        1.335e-05,
+        1.669e-05,
+        1.36e-05,
+        1.679e-05,
+        1.69e-05,
+        1.122e-05,
+        1.841e-05,
+        1.358e-05,
+        1.513e-05,
+        1.305e-05
+      ],
+      [
+        1.793e-05,
+        1.277e-05,
+        1.771e-05,
+        1.38e-05,
+        1.048e-05,
+        1.261e-05,
+        1.788e-05,
+        1.918e-05,
+        1.779e-05,
+        1.692e-05,
+        1.696e-05,
+        1.719e-05
+      ],
+      [
+        1.715e-05,
+        2.014e-05,
+        2.372e-05,
+        1.668e-05,
+        2.095e-05,
+        2.399e-05,
+        2.354e-05,
+        1.554e-05,
+        2.234e-05,
+        2.087e-05,
+        1.887e-05,
+        1.879e-05
+      ],
+      [
+        3.021e-05,
+        3.011e-05,
+        3.371e-05,
+        3.405e-05,
+        3.758e-05,
+        2.707e-05,
+        3.336e-05,
+        4.513e-05,
+        3.181e-05,
+        3.377e-05,
+        3.149e-05,
+        2.839e-05
+      ]
+    ]
+  },
+  "ar06_bf16_precision_trap": {
+    "naive_bf16_nonfinite_count": 3,
+    "fp32_clamped_nonfinite_count": 0
+  },
+  "gold_nugget_ablations": {
+    "ferro_polar_dct_sibling_polar_dct": {
+      "dead_unrepaired": {
+        "zero_shot_val_rmse": 0.8703,
+        "zero_shot_val_rho": 0.8599,
+        "after_25_steps_val_rmse": 0.8703,
+        "after_25_steps_val_rho": 0.8599
+      },
+      "kaiming_random": {
+        "zero_shot_val_rmse": 0.8709,
+        "zero_shot_val_rho": 0.8597,
+        "after_25_steps_val_rmse": 0.5705,
+        "after_25_steps_val_rho": 0.8586
+      },
+      "identity_init": {
+        "zero_shot_val_rmse": 0.8703,
+        "zero_shot_val_rho": 0.8599,
+        "after_25_steps_val_rmse": 0.5632,
+        "after_25_steps_val_rho": 0.8585
+      },
+      "sibling_mean_copy": {
+        "zero_shot_val_rmse": 0.9337,
+        "zero_shot_val_rho": 0.8588,
+        "after_25_steps_val_rmse": 0.5816,
+        "after_25_steps_val_rho": 0.859
+      },
+      "low_rank_svd_r16": {
+        "zero_shot_val_rmse": 0.9247,
+        "zero_shot_val_rho": 0.859,
+        "after_25_steps_val_rmse": 0.5802,
+        "after_25_steps_val_rho": 0.8589
+      },
+      "ferro_polar_dct_sibling_polar_dct": {
+        "zero_shot_val_rmse": 0.8705,
+        "zero_shot_val_rho": 0.86,
+        "after_25_steps_val_rmse": 0.5601,
+        "after_25_steps_val_rho": 0.8589
+      }
+    },
+    "ferro_theta_lora_theta_weight_ae_lora": {
+      "true_corrupted_layers": [
+        "layer_2",
+        "layer_5"
+      ],
+      "zero_data_ae_detected_layers": [
+        "layer_2",
+        "layer_5"
+      ],
+      "detection_exact_match": true,
+      "ae_fit_mse": 0.059382,
+      "uniform_lora_all8_r2": {
+        "trainable_params": 4096,
+        "val_rmse": 0.7951,
+        "val_rho": 0.7244,
+        "selected_layers": [
+          "layer_0",
+          "layer_1",
+          "layer_2",
+          "layer_3",
+          "layer_4",
+          "layer_5",
+          "layer_6",
+          "layer_7"
+        ]
+      },
+      "random_lora_2layers_r8": {
+        "trainable_params": 4096,
+        "val_rmse": 0.7972,
+        "val_rho": 0.7274,
+        "selected_layers": [
+          "layer_0",
+          "layer_7"
+        ]
+      },
+      "ferro_theta_lora_theta_ae_riemannian_lora_r8": {
+        "trainable_params": 4096,
+        "val_rmse": 0.8008,
+        "val_rho": 0.7216,
+        "selected_layers": [
+          "layer_2",
+          "layer_5"
+        ]
+      }
+    },
+    "oss01_kahan_polar_muon_bf16": {
+      "regime": "sub-ULP BF16 weights (~1.0 scale, ULP=7.8e-3, lr=2.5e-4, cond=50, 50x grad spike @ step 40)",
+      "plain_bf16_adamw": {
+        "init_mse": 17.57413,
+        "final_mse": 17.48075,
+        "mse_reduction_pct": 0.53,
+        "mean_abs_weight_delta": 0.00297,
+        "master_weight_bytes": 32768,
+        "stalled_sub_ulp": false
+      },
+      "plain_bf16_muon_no_kahan": {
+        "init_mse": 17.57413,
+        "final_mse": 17.5323,
+        "mse_reduction_pct": 0.24,
+        "mean_abs_weight_delta": 0.002542,
+        "master_weight_bytes": 32768,
+        "stalled_sub_ulp": false
+      },
+      "fp32_adamw_2x_mem": {
+        "init_mse": 17.57468,
+        "final_mse": 15.59845,
+        "mse_reduction_pct": 11.24,
+        "mean_abs_weight_delta": 0.036425,
+        "master_weight_bytes": 65536,
+        "stalled_sub_ulp": false
+      },
+      "oss01_kahan_polar_muon_bf16": {
+        "init_mse": 17.57413,
+        "final_mse": 14.81505,
+        "mse_reduction_pct": 15.7,
+        "mean_abs_weight_delta": 0.059145,
+        "master_weight_bytes": 32768,
+        "stalled_sub_ulp": false
+      }
+    }
+  },
+  "receipt_sha16": "69a5e89d1d22d3f7"
+}
